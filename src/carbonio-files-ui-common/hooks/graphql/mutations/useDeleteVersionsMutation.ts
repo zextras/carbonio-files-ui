@@ -17,6 +17,7 @@ import {
 	GetVersionsQuery,
 	GetVersionsQueryVariables
 } from '../../../types/graphql/types';
+import { debouncedRefreshQuota } from '../../../utils/quotaUtils';
 import { useErrorHandler } from '../../useErrorHandler';
 
 export type DeleteVersionsType = (
@@ -57,6 +58,11 @@ export function useDeleteVersionsMutation(): DeleteVersionsType {
 						);
 					}
 				}
+			}).then((value) => {
+				if (value.data?.deleteVersions && value.data.deleteVersions.length > 0) {
+					debouncedRefreshQuota();
+				}
+				return value;
 			}),
 		[deleteVersionsMutation]
 	);

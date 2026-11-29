@@ -17,6 +17,7 @@ import {
 	useSnackbar,
 	DropdownItem
 } from '@zextras/carbonio-design-system';
+import { noop } from 'lodash';
 import { useTranslation } from 'react-i18next';
 
 import { useUserInfo } from '../../../../hooks/useUserInfo';
@@ -86,7 +87,8 @@ export const VersionRow = ({
 	const { downloadNode } = useDownloadNodes();
 
 	const deleteVersionCallback = useCallback(() => {
-		deleteVersions(nodeId, [version]);
+		// the error is already notified by the error handler of the mutation
+		deleteVersions(nodeId, [version]).catch(noop);
 	}, [deleteVersions, nodeId, version]);
 
 	const keepVersionCallback = useCallback(() => {

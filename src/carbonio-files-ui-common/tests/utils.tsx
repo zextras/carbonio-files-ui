@@ -36,6 +36,7 @@ import { I18nextProvider } from 'react-i18next';
 import { MemoryRouter } from 'react-router-dom';
 
 import { queriesExtended } from './queries';
+import { QUOTA_CHANGED_EVENT } from '../../constants';
 import * as useCreateOptionsModule from '../../hooks/useCreateOptions';
 import { CreateOption } from '../../hooks/useCreateOptions';
 import I18nFactory from '../../mocks/i18n-test-factory';
@@ -88,6 +89,16 @@ export const buildBreadCrumbRegExp = (...nodesNames: string[]): RegExp => {
 	regExp += `(?!/)$`;
 	return RegExp(regExp, 'g');
 };
+
+/**
+ * Spy on the events dispatched on window.
+ * @returns a function that counts the quota changed events dispatched since the spy was created
+ */
+export function spyOnQuotaChangedEvent(): () => number {
+	const dispatchEventSpy = vi.spyOn(window, 'dispatchEvent');
+	return (): number =>
+		dispatchEventSpy.mock.calls.filter(([event]) => event.type === QUOTA_CHANGED_EVENT).length;
+}
 
 export function generateError(
 	message: string,
