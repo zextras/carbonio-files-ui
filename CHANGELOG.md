@@ -1,3 +1,9 @@
+## [3.2.9](https://github.com/zextras/carbonio-files-ui/compare/v3.2.8...v3.2.9) (2026-11-30)
+
+### Bug Fixes
+
+* refresh quota after permanently deleting nodes or versions ([#746](https://github.com/zextras/carbonio-files-ui/issues/746)) ([80abe8e](https://github.com/zextras/carbonio-files-ui/commit/80abe8e9967dc64d9de58eaa2230c696f1d20c6d))
+
 ## [3.2.8](https://github.com/zextras/carbonio-files-ui/compare/v3.2.7...v3.2.8) (2026-11-30)
 
 ### Other changes
