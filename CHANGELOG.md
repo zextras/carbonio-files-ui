@@ -1,3 +1,28 @@
+## [3.2.8](https://github.com/zextras/carbonio-files-ui/compare/v3.2.7...v3.2.8) (2026-11-30)
+
+### Other changes
+
+* **deps:** lock file maintenance ([#748](https://github.com/zextras/carbonio-files-ui/issues/748)) ([33c5371](https://github.com/zextras/carbonio-files-ui/commit/33c537182ab3ae921e27a4e224099faa09b5679e))
+* **deps:** update dependency zextras/jenkins-lib-common to v5.5.5 ([#741](https://github.com/zextras/carbonio-files-ui/issues/741)) ([cf12171](https://github.com/zextras/carbonio-files-ui/commit/cf1217141963b83a857055487f3d6634cf742ca2))
+
+## [3.2.7](https://github.com/zextras/carbonio-files-ui/compare/v3.2.6...v3.2.7) (2026-11-26)
+
+### Bug Fixes
+
+* name the docs file action in its error message ([#745](https://github.com/zextras/carbonio-files-ui/issues/745)) ([f23150f](https://github.com/zextras/carbonio-files-ui/commit/f23150f72eeb7b7f93b44796f25df7356b563049))
+
+## [3.2.6](https://github.com/zextras/carbonio-files-ui/compare/v3.2.5...v3.2.6) (2026-11-26)
+
+### Other changes
+
+* **deps-dev:** bump @graphql-eslint/eslint-plugin to v4 ([#744](https://github.com/zextras/carbonio-files-ui/issues/744)) ([46d6d56](https://github.com/zextras/carbonio-files-ui/commit/46d6d567929353fa30cb666fdb9754dcf0d96e17))
+
+## [3.2.5](https://github.com/zextras/carbonio-files-ui/compare/v3.2.4...v3.2.5) (2026-11-26)
+
+### Other changes
+
+* **deps-dev:** migrate to @zextras/carbonio-ui-configs 3.x ([#743](https://github.com/zextras/carbonio-files-ui/issues/743)) ([32fd68c](https://github.com/zextras/carbonio-files-ui/commit/32fd68c334492d7b867083f490f81141ae4e0f4d))
+
 ## [3.2.4](https://github.com/zextras/carbonio-files-ui/compare/v3.2.3...v3.2.4) (2026-11-23)
 
 ### Other changes

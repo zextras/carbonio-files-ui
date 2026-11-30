@@ -24,7 +24,7 @@ import {
 	populateConfigs,
 	populateFile
 } from '../../../mocks/mockUtils';
-import { generateError, setup, screen, within } from '../../../tests/utils';
+import { generateError, setup, screen, spyOnQuotaChangedEvent, within } from '../../../tests/utils';
 import { Resolvers } from '../../../types/graphql/resolvers-types';
 import {
 	File as FilesFile,
@@ -33,6 +33,7 @@ import {
 	GetVersionsQueryVariables,
 	NodeType
 } from '../../../types/graphql/types';
+import { REFRESH_QUOTA_DEBOUNCE_TIME } from '../../../utils/quotaUtils';
 import {
 	mockCloneVersion,
 	mockDeleteVersions,
@@ -855,6 +856,70 @@ describe('Versioning', () => {
 		expect(tooltip).not.toBeInTheDocument();
 		await user.click(keepVersion);
 		expect(screen.queryByText(/version marked as to be kept forever/i)).not.toBeInTheDocument();
+	});
+
+	describe('Quota refresh', () => {
+		function populateDeletableVersions(): {
+			node: FilesFile;
+			versions: ReturnType<typeof getVersionFromFile>[];
+		} {
+			const fileVersion1 = populateFile();
+			fileVersion1.permissions.can_write_file = true;
+			fileVersion1.keep_forever = false;
+			const fileVersion2 = incrementVersion(fileVersion1, true);
+			return {
+				node: fileVersion2,
+				versions: [getVersionFromFile(fileVersion2), getVersionFromFile(fileVersion1)]
+			};
+		}
+
+		it('should dispatch the quota changed event once, after the debounce, when a version is deleted', async () => {
+			const { node, versions } = populateDeletableVersions();
+			const mocks = {
+				Query: {
+					getConfigs: mockGetConfigs(),
+					getVersions: mockGetVersions(versions as FilesFile[])
+				},
+				Mutation: {
+					deleteVersions: mockDeleteVersions([versions[1].version])
+				}
+			} satisfies Partial<Resolvers>;
+			const countQuotaChangedEvents = spyOnQuotaChangedEvent();
+			const { user } = setup(<Versioning node={node} />, { mocks });
+			await screen.findByText(getChipLabel(node.last_editor));
+			const versionIcons = screen.getByTestId(SELECTORS.versionIcons(versions[1].version));
+			await user.click(within(versionIcons).getByTestId(ICON_REGEXP.moreVertical));
+			await user.click(await screen.findByText(/delete version/i));
+			await waitFor(() => expect(screen.getAllByText(/Version \d/)).toHaveLength(1));
+			expect(countQuotaChangedEvents()).toBe(0);
+			await act(async () => {
+				await vi.advanceTimersByTimeAsync(REFRESH_QUOTA_DEBOUNCE_TIME);
+			});
+			expect(countQuotaChangedEvents()).toBe(1);
+		});
+		it('should not dispatch the quota changed event if the version deletion fails', async () => {
+			const { node, versions } = populateDeletableVersions();
+			const mocks = {
+				Query: {
+					getConfigs: mockGetConfigs(),
+					getVersions: mockGetVersions(versions as FilesFile[])
+				},
+				Mutation: {
+					deleteVersions: mockErrorResolver(generateError('Delete version failed'))
+				}
+			} satisfies Partial<Resolvers>;
+			const countQuotaChangedEvents = spyOnQuotaChangedEvent();
+			const { user } = setup(<Versioning node={node} />, { mocks });
+			await screen.findByText(getChipLabel(node.last_editor));
+			const versionIcons = screen.getByTestId(SELECTORS.versionIcons(versions[1].version));
+			await user.click(within(versionIcons).getByTestId(ICON_REGEXP.moreVertical));
+			await user.click(await screen.findByText(/delete version/i));
+			await screen.findByText(/delete version failed/i);
+			await act(async () => {
+				await vi.advanceTimersByTimeAsync(REFRESH_QUOTA_DEBOUNCE_TIME);
+			});
+			expect(countQuotaChangedEvents()).toBe(0);
+		});
 	});
 
 	it('should show the over quota error snackbar if clone action fails for over quota', async () => {
