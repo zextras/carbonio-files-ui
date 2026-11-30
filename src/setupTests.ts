@@ -24,6 +24,7 @@ import { uploadFunctionsVar, uploadVar } from './carbonio-files-ui-common/apollo
 import { viewModeVar } from './carbonio-files-ui-common/apollo/viewModeVar';
 import { NODES_SORT_DEFAULT, VIEW_MODE_DEFAULT } from './carbonio-files-ui-common/constants';
 import { healthCache } from './carbonio-files-ui-common/hooks/useHealthInfo';
+import { debouncedRefreshQuota } from './carbonio-files-ui-common/utils/quotaUtils';
 import { UploadQueue } from './carbonio-files-ui-common/utils/uploadUtils';
 import { LOGGED_USER_ACCOUNT } from './mocks/constants';
 import server from './mocks/server';
@@ -209,6 +210,9 @@ afterEach(() => {
 	// UploadQueue is a module singleton: free the slots of the uploads a failed test left pending,
 	// otherwise the uploads of the following tests in the file never start
 	UploadQueue.removeAndStartNext(...Object.keys(uploadVar()));
+	// debouncedRefreshQuota is a module singleton: clearAllTimers removes its pending timer without
+	// resetting it, so the debounce would never schedule again in the following tests of the file
+	debouncedRefreshQuota.cancel();
 	server.resetHandlers();
 	act(() => {
 		window.resizeTo(1024, 768);
