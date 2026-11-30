@@ -1,3 +1,10 @@
+## [3.2.8](https://github.com/zextras/carbonio-files-ui/compare/v3.2.7...v3.2.8) (2026-11-30)
+
+### Other changes
+
+* **deps:** lock file maintenance ([#748](https://github.com/zextras/carbonio-files-ui/issues/748)) ([33c5371](https://github.com/zextras/carbonio-files-ui/commit/33c537182ab3ae921e27a4e224099faa09b5679e))
+* **deps:** update dependency zextras/jenkins-lib-common to v5.5.5 ([#741](https://github.com/zextras/carbonio-files-ui/issues/741)) ([cf12171](https://github.com/zextras/carbonio-files-ui/commit/cf1217141963b83a857055487f3d6634cf742ca2))
+
 ## [3.2.7](https://github.com/zextras/carbonio-files-ui/compare/v3.2.6...v3.2.7) (2026-11-26)
 
 ### Bug Fixes
