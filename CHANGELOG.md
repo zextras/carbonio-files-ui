@@ -1,3 +1,9 @@
+## [3.2.10](https://github.com/zextras/carbonio-files-ui/compare/v3.2.9...v3.2.10) (2026-11-30)
+
+### Other changes
+
+* **deps:** weekly dependencies update 2026-11-23 ([#738](https://github.com/zextras/carbonio-files-ui/issues/738)) ([494e13d](https://github.com/zextras/carbonio-files-ui/commit/494e13d3c0e4f3a96812b5d9daaa252bbdae8b02))
+
 ## [3.2.9](https://github.com/zextras/carbonio-files-ui/compare/v3.2.8...v3.2.9) (2026-11-30)
 
 ### Bug Fixes
