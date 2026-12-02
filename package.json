@@ -5,7 +5,7 @@
 	"main": "src/app.tsx",
 	"packageManager": "pnpm@10.33.0",
 	"engines": {
-		"node": "v22",
+		"node": "24",
 		"pnpm": ">=10"
 	},
 	"scripts": {
@@ -66,7 +66,7 @@
 		"@testing-library/user-event": "14.6.13",
 		"@types/core-js": "2.5.8",
 		"@types/lodash": "4.17.28",
-		"@types/node": "20.19.43",
+		"@types/node": "24.19.4",
 		"@types/react": "18.3.32",
 		"@types/react-dom": "18.3.7",
 		"@vitejs/plugin-react": "5.2.0",
