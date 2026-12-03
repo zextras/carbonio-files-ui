@@ -370,6 +370,11 @@ describe('Versioning', () => {
 			}
 		} satisfies Partial<Resolvers>;
 
+		let releaseGetVersions = (): void => undefined;
+		const getVersionsReleased = new Promise<void>((resolve) => {
+			releaseGetVersions = resolve;
+		});
+
 		server.use(
 			http.post<UploadVersionRequestParams, UploadRequestBody, UploadVersionResponse>(
 				`${REST_ENDPOINT}${UPLOAD_VERSION_PATH}`,
@@ -379,9 +384,10 @@ describe('Versioning', () => {
 						version: 5
 					})
 			),
-			graphql.query<GetVersionsQuery, GetVersionsQueryVariables>(GetVersionsDocument, () =>
-				HttpResponse.json({ data: { getVersions: [version5, ...versions] } })
-			)
+			graphql.query<GetVersionsQuery, GetVersionsQueryVariables>(GetVersionsDocument, async () => {
+				await getVersionsReleased;
+				return HttpResponse.json({ data: { getVersions: [version5, ...versions] } });
+			})
 		);
 
 		const { user } = setup(<Versioning node={fileVersion4} />, { mocks });
@@ -391,6 +397,7 @@ describe('Versioning', () => {
 		const file = new File(['(⌐□_□)'], fileVersion5.name, { type: fileVersion5.mime_type });
 		const input = await screen.findByAltText(/Hidden file input/i);
 		await user.upload(input, file);
+		releaseGetVersions();
 		await waitFor(() => expect(screen.getAllByText(/Version \d/)).toHaveLength(5));
 		const version5LastEditor = screen.getByText(getChipLabel(version5.last_editor));
 		expect(version5LastEditor).toBeVisible();
@@ -533,6 +540,11 @@ describe('Versioning', () => {
 			}
 		} satisfies Partial<Resolvers>;
 
+		let releaseGetVersions = (): void => undefined;
+		const getVersionsReleased = new Promise<void>((resolve) => {
+			releaseGetVersions = resolve;
+		});
+
 		server.use(
 			http.post<UploadVersionRequestParams, UploadRequestBody, UploadVersionResponse>(
 				`${REST_ENDPOINT}${UPLOAD_VERSION_PATH}`,
@@ -542,9 +554,10 @@ describe('Versioning', () => {
 						version: fileVersionUpload.version
 					})
 			),
-			graphql.query<GetVersionsQuery, GetVersionsQueryVariables>(GetVersionsDocument, () =>
-				HttpResponse.json({ data: { getVersions: updatedVersions } })
-			)
+			graphql.query<GetVersionsQuery, GetVersionsQueryVariables>(GetVersionsDocument, async () => {
+				await getVersionsReleased;
+				return HttpResponse.json({ data: { getVersions: updatedVersions } });
+			})
 		);
 
 		const { user } = setup(<Versioning node={baseFile} />, { mocks });
@@ -559,6 +572,7 @@ describe('Versioning', () => {
 		});
 		const input = await screen.findByAltText(/Hidden file input/i);
 		await user.upload(input, file);
+		releaseGetVersions();
 		// uploaded version is visible and first version is removed from list
 		expect(await screen.findByText(RegExp(`version ${versionUpload.version}`, 'i'))).toBeVisible();
 		expect(screen.queryByText(/version 1/i)).not.toBeInTheDocument();
