@@ -168,10 +168,10 @@ export const HEALTH_PATH = '/health';
 export const PREVIEW_PATH = '/preview';
 export const FILES_API_VERSIONS_PATH = '/versions';
 export const FILES_API_VERSION_HEADER = 'X-FILES-API-VERSION';
-// the Files API versions this UI speaks, per edition: a newest of 'current' follows the server it runs against
+// the Files API versions this UI speaks, per edition: newest is the latest backend release the UI was aligned with, never 'current', so a newer server converts for this UI
 export const FILES_API_VERSIONS: Record<FilesEdition, { oldest: string; newest: string }> = {
-	ce: { oldest: '3.0.14', newest: 'current' },
-	advanced: { oldest: '4.0.14', newest: 'current' }
+	ce: { oldest: '3.0.14', newest: '3.0.16' },
+	advanced: { oldest: '4.0.14', newest: '4.0.16' }
 };
 export const PREVIEW_TYPE = {
 	IMAGE: 'image',

@@ -23,6 +23,7 @@ import {
 	DOWNLOAD_PATH_CHECK,
 	FILES_API_VERSION_HEADER,
 	ERROR_CODE,
+	FILES_API_VERSIONS,
 	FILES_API_VERSIONS_PATH,
 	HTTP_STATUS_CODE,
 	REST_ENDPOINT,
@@ -179,6 +180,14 @@ describe('Files API version', () => {
 			isCarbonioCEVar(true);
 			serverAt({ edition: 'advanced', current: '4.0.14', oldestSupported: '4.0.14' });
 			await expect(getFilesApi()).resolves.toEqual({ edition: 'advanced', version: '4.0.14' });
+		});
+
+		it('declares its own newest version to a newer server, which converts for it', async () => {
+			serverAt({ edition: 'ce', current: '9.0.0', oldestSupported: '3.0.14' });
+			await expect(getFilesApi()).resolves.toEqual({
+				edition: 'ce',
+				version: FILES_API_VERSIONS.ce.newest
+			});
 		});
 
 		it('takes the shell edition and the oldest version of the client on a server without versions', async () => {
