@@ -1,3 +1,9 @@
+## [3.2.12](https://github.com/zextras/carbonio-files-ui/compare/v3.2.11...v3.2.12) (2026-12-03)
+
+### Other changes
+
+* require Node 24 for development and CI ([#749](https://github.com/zextras/carbonio-files-ui/issues/749)) ([c1e8e5f](https://github.com/zextras/carbonio-files-ui/commit/c1e8e5f6e512881ce59f0afd024f26b7b77f0725))
+
 ## [3.2.11](https://github.com/zextras/carbonio-files-ui/compare/v3.2.10...v3.2.11) (2026-12-01)
 
 ### Other changes
