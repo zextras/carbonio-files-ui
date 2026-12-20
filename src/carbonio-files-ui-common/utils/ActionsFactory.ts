@@ -62,7 +62,6 @@ const completeListActionsForNode = [
 	Action.Copy,
 	Action.Move,
 	Action.Rename,
-	Action.TransferOwnership,
 	Action.MoveToTrash,
 	Action.Restore,
 	Action.DeletePermanently
