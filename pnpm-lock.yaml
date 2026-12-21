@@ -2837,7 +2837,7 @@ packages:
       react-dom: ^18.3.1
 
   '@zextras/carbonio-search-ui@https://codeload.github.com/zextras/carbonio-search-ui/tar.gz/f65b164be5d8ccbe8656605f9bff60592c795a15':
-    resolution: {tarball: https://codeload.github.com/zextras/carbonio-search-ui/tar.gz/f65b164be5d8ccbe8656605f9bff60592c795a15}
+    resolution: {gitHosted: true, tarball: https://codeload.github.com/zextras/carbonio-search-ui/tar.gz/f65b164be5d8ccbe8656605f9bff60592c795a15}
     version: 0.1.47
     engines: {node: v24, pnpm: '>=10'}
     peerDependencies:
