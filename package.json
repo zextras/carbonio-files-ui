@@ -3,7 +3,7 @@
 	"version": "3.2.24",
 	"description": "Files module",
 	"main": "src/app.tsx",
-	"packageManager": "pnpm@10.33.0",
+	"packageManager": "pnpm@10.34.10",
 	"engines": {
 		"node": "24",
 		"pnpm": ">=10"
