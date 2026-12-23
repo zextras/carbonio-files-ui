@@ -1,3 +1,10 @@
+## [3.2.25](https://github.com/zextras/carbonio-files-ui/compare/v3.2.24...v3.2.25) (2026-12-23)
+
+### Other changes
+
+* **deps:** update dependency zextras/jenkins-lib-common to v5.7.3 ([2fc1c55](https://github.com/zextras/carbonio-files-ui/commit/2fc1c5571e791a7c984558f5ed0e504a2ee0f421))
+* raise the pipeline timeout to 45 minutes ([b3f628d](https://github.com/zextras/carbonio-files-ui/commit/b3f628d9506b3247c8a330eeccff51eaa26bbbab))
+
 ## [3.2.24](https://github.com/zextras/carbonio-files-ui/compare/v3.2.23...v3.2.24) (2026-12-22)
 
 ### Other changes
