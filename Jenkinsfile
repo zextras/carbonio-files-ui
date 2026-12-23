@@ -14,5 +14,5 @@ library(
 )
 
 uiPipeline(
-    timeout: 30
+    timeout: 45
 )
