@@ -187,8 +187,8 @@ importers:
         specifier: 4.1.12
         version: 4.1.12(vitest@4.1.12)
       '@zextras/carbonio-search-ui':
-        specifier: github:zextras/carbonio-search-ui#v0.1.53
-        version: https://codeload.github.com/zextras/carbonio-search-ui/tar.gz/67f33b6205d40eab27683fe5e417f8c7f861eefd(@types/react@18.3.33)(@zextras/carbonio-design-system@12.3.7(@emotion/react@11.14.0(@types/react@18.3.33)(react@18.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.33)(react@18.3.1))(@types/react@18.3.33)(react@18.3.1))(date-fns@4.4.0)(lodash@4.18.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@zextras/carbonio-shell-ui@15.5.10(ff3d7d954b7c2b7d4d48ae8873167afb))
+        specifier: github:zextras/carbonio-search-ui#v0.1.54
+        version: https://codeload.github.com/zextras/carbonio-search-ui/tar.gz/7ede50b36f50d1b0b5e507d48b1859f5e6be57ee(@types/react@18.3.33)(@zextras/carbonio-design-system@12.3.7(@emotion/react@11.14.0(@types/react@18.3.33)(react@18.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.33)(react@18.3.1))(@types/react@18.3.33)(react@18.3.1))(date-fns@4.4.0)(lodash@4.18.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@zextras/carbonio-shell-ui@15.5.10(ff3d7d954b7c2b7d4d48ae8873167afb))
       '@zextras/carbonio-ui-configs':
         specifier: 3.0.35
         version: 3.0.35(@testing-library/dom@10.4.2)(typescript@5.9.3)
@@ -2836,9 +2836,9 @@ packages:
       react: ^18.3.1
       react-dom: ^18.3.1
 
-  '@zextras/carbonio-search-ui@https://codeload.github.com/zextras/carbonio-search-ui/tar.gz/67f33b6205d40eab27683fe5e417f8c7f861eefd':
-    resolution: {tarball: https://codeload.github.com/zextras/carbonio-search-ui/tar.gz/67f33b6205d40eab27683fe5e417f8c7f861eefd}
-    version: 0.1.53
+  '@zextras/carbonio-search-ui@https://codeload.github.com/zextras/carbonio-search-ui/tar.gz/7ede50b36f50d1b0b5e507d48b1859f5e6be57ee':
+    resolution: {tarball: https://codeload.github.com/zextras/carbonio-search-ui/tar.gz/7ede50b36f50d1b0b5e507d48b1859f5e6be57ee}
+    version: 0.1.54
     engines: {node: '24', pnpm: '>=10'}
     peerDependencies:
       '@zextras/carbonio-design-system': ^12.0.0
@@ -10802,7 +10802,7 @@ snapshots:
       react-datepicker: 7.6.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react-dom: 18.3.1(react@18.3.1)
 
-  '@zextras/carbonio-search-ui@https://codeload.github.com/zextras/carbonio-search-ui/tar.gz/67f33b6205d40eab27683fe5e417f8c7f861eefd(@types/react@18.3.33)(@zextras/carbonio-design-system@12.3.7(@emotion/react@11.14.0(@types/react@18.3.33)(react@18.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.33)(react@18.3.1))(@types/react@18.3.33)(react@18.3.1))(date-fns@4.4.0)(lodash@4.18.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@zextras/carbonio-shell-ui@15.5.10(ff3d7d954b7c2b7d4d48ae8873167afb))':
+  '@zextras/carbonio-search-ui@https://codeload.github.com/zextras/carbonio-search-ui/tar.gz/7ede50b36f50d1b0b5e507d48b1859f5e6be57ee(@types/react@18.3.33)(@zextras/carbonio-design-system@12.3.7(@emotion/react@11.14.0(@types/react@18.3.33)(react@18.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.33)(react@18.3.1))(@types/react@18.3.33)(react@18.3.1))(date-fns@4.4.0)(lodash@4.18.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@zextras/carbonio-shell-ui@15.5.10(ff3d7d954b7c2b7d4d48ae8873167afb))':
     dependencies:
       '@emotion/react': 11.14.0(@types/react@18.3.33)(react@18.3.1)
       '@emotion/styled': 11.14.1(@emotion/react@11.14.0(@types/react@18.3.33)(react@18.3.1))(@types/react@18.3.33)(react@18.3.1)
