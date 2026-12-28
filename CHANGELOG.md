@@ -1,3 +1,10 @@
+## [3.2.30](https://github.com/zextras/carbonio-files-ui/compare/v3.2.29...v3.2.30) (2026-12-28)
+
+### Other changes
+
+* **deps:** lock file maintenance ([#771](https://github.com/zextras/carbonio-files-ui/issues/771)) ([ea0c7c3](https://github.com/zextras/carbonio-files-ui/commit/ea0c7c36baf3ace5ecf336d990e20fb21b2edc9c))
+* **deps:** update dependency @zextras/carbonio-search-ui to v0.1.54 ([#770](https://github.com/zextras/carbonio-files-ui/issues/770)) ([dff0b83](https://github.com/zextras/carbonio-files-ui/commit/dff0b83f34f31cad73183a346d7e39d6c7d3d03a))
+
 ## [3.2.29](https://github.com/zextras/carbonio-files-ui/compare/v3.2.28...v3.2.29) (2026-12-28)
 
 ### Other changes
