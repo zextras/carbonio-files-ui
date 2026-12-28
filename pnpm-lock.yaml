@@ -187,14 +187,14 @@ importers:
         specifier: 4.1.12
         version: 4.1.12(vitest@4.1.12)
       '@zextras/carbonio-search-ui':
-        specifier: github:zextras/carbonio-search-ui#v0.1.47
-        version: https://codeload.github.com/zextras/carbonio-search-ui/tar.gz/f65b164be5d8ccbe8656605f9bff60592c795a15(@types/react@18.3.33)(@zextras/carbonio-design-system@12.3.7(@emotion/react@11.14.0(@types/react@18.3.33)(react@18.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.33)(react@18.3.1))(@types/react@18.3.33)(react@18.3.1))(date-fns@4.4.0)(lodash@4.18.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@zextras/carbonio-shell-ui@15.5.10(ff3d7d954b7c2b7d4d48ae8873167afb))
+        specifier: github:zextras/carbonio-search-ui#v0.1.53
+        version: https://codeload.github.com/zextras/carbonio-search-ui/tar.gz/67f33b6205d40eab27683fe5e417f8c7f861eefd(@types/react@18.3.33)(@zextras/carbonio-design-system@12.3.7(@emotion/react@11.14.0(@types/react@18.3.33)(react@18.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.33)(react@18.3.1))(@types/react@18.3.33)(react@18.3.1))(date-fns@4.4.0)(lodash@4.18.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@zextras/carbonio-shell-ui@15.5.10(ff3d7d954b7c2b7d4d48ae8873167afb))
       '@zextras/carbonio-ui-configs':
-        specifier: 3.0.31
-        version: 3.0.31(@testing-library/dom@10.4.2)(typescript@5.9.3)
+        specifier: 3.0.35
+        version: 3.0.35(@testing-library/dom@10.4.2)(typescript@5.9.3)
       '@zextras/carbonio-ui-sdk':
-        specifier: 2.5.0
-        version: 2.5.0(typescript@5.9.3)
+        specifier: 2.6.0
+        version: 2.6.0(typescript@5.9.3)
       babel-plugin-transform-import-meta:
         specifier: 2.3.3
         version: 2.3.3(@babel/core@7.29.21)
@@ -205,8 +205,8 @@ importers:
         specifier: 8.57.1
         version: 8.57.1
       eslint-plugin-jest-dom:
-        specifier: 5.12.4
-        version: 5.12.4(@testing-library/dom@10.4.2)(eslint@8.57.1)
+        specifier: 5.12.6
+        version: 5.12.6(@testing-library/dom@10.4.2)(eslint@8.57.1)
       eslint-plugin-no-autofix:
         specifier: 2.1.0
         version: 2.1.0(eslint@8.57.1)
@@ -2836,10 +2836,10 @@ packages:
       react: ^18.3.1
       react-dom: ^18.3.1
 
-  '@zextras/carbonio-search-ui@https://codeload.github.com/zextras/carbonio-search-ui/tar.gz/f65b164be5d8ccbe8656605f9bff60592c795a15':
-    resolution: {tarball: https://codeload.github.com/zextras/carbonio-search-ui/tar.gz/f65b164be5d8ccbe8656605f9bff60592c795a15}
-    version: 0.1.47
-    engines: {node: v24, pnpm: '>=10'}
+  '@zextras/carbonio-search-ui@https://codeload.github.com/zextras/carbonio-search-ui/tar.gz/67f33b6205d40eab27683fe5e417f8c7f861eefd':
+    resolution: {tarball: https://codeload.github.com/zextras/carbonio-search-ui/tar.gz/67f33b6205d40eab27683fe5e417f8c7f861eefd}
+    version: 0.1.53
+    engines: {node: '24', pnpm: '>=10'}
     peerDependencies:
       '@zextras/carbonio-design-system': ^12.0.0
       '@zextras/carbonio-shell-ui': '>=14.0.0'
@@ -2879,8 +2879,8 @@ packages:
       react-router-dom:
         optional: true
 
-  '@zextras/carbonio-ui-configs@3.0.31':
-    resolution: {integrity: sha512-PbNOhxk+rcBXZXT8M7+FgGDrZlXbxfvxt0/2mNAdlGrXitHyM9tHBdTY8EorOGYdoT8w8PKsxeVILSFL+em7gw==}
+  '@zextras/carbonio-ui-configs@3.0.35':
+    resolution: {integrity: sha512-y4RmuMKmTrMjkOMJbwkrCzDeDfi06HV8Wa8gZtzG2x+S7IWQeTmf/J5sqfM7qKaQWFJetX3mr2QwyF0zBjIXRw==}
     peerDependencies:
       typescript: '>=5.4.0 <6.1.0'
 
@@ -2892,8 +2892,8 @@ packages:
       react: ^18.3.1
       react-dom: ^18.3.1
 
-  '@zextras/carbonio-ui-sdk@2.5.0':
-    resolution: {integrity: sha512-1FZMyBs2uc7GSwFt//RJUQu6zEwIQaOBo02ZxsRMp6irNl6rRCPnf/Y28E95Oc4kY2nNtDiMFX+9u4Abcuox4Q==}
+  '@zextras/carbonio-ui-sdk@2.6.0':
+    resolution: {integrity: sha512-O9ImR+Q1AmrfInXxZf++QLcyakWDuDOXqOE3REDGTOr7yoeoaaZCYADx46ZkB2qKBLzakNnY0YhOc7jCblVY3g==}
     engines: {node: v22, pnpm: '>=9'}
     hasBin: true
 
@@ -4063,8 +4063,8 @@ packages:
       '@testing-library/dom':
         optional: true
 
-  eslint-plugin-jest-dom@5.12.4:
-    resolution: {integrity: sha512-MkCzeD6NlXTW3wQDrSG9/x3g4eKEKIuyc/WK7qVg+DwU6vW9IkWnE34rksdWQHFuA6SUzWF6VhdSIuwPxDVzYA==}
+  eslint-plugin-jest-dom@5.12.6:
+    resolution: {integrity: sha512-41jUhXv+MWUj/W1zDwN9SMImN9CFwMzdb1YwkN1OrFV+w3ufL58t/Dk5zDgnKhcVZF36HdGC6EV7ileUlt9ZfQ==}
     engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0, npm: '>=6', yarn: '>=1'}
     peerDependencies:
       '@testing-library/dom': ^8.0.0 || ^9.0.0 || ^10.0.0
@@ -10393,8 +10393,8 @@ snapshots:
 
   '@typescript-eslint/project-service@8.70.0(typescript@5.9.3)':
     dependencies:
-      '@typescript-eslint/tsconfig-utils': 8.70.0(typescript@5.9.3)
-      '@typescript-eslint/types': 8.70.0
+      '@typescript-eslint/tsconfig-utils': 8.77.0(typescript@5.9.3)
+      '@typescript-eslint/types': 8.77.0
       debug: 4.4.3
       typescript: 5.9.3
     transitivePeerDependencies:
@@ -10802,7 +10802,7 @@ snapshots:
       react-datepicker: 7.6.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react-dom: 18.3.1(react@18.3.1)
 
-  '@zextras/carbonio-search-ui@https://codeload.github.com/zextras/carbonio-search-ui/tar.gz/f65b164be5d8ccbe8656605f9bff60592c795a15(@types/react@18.3.33)(@zextras/carbonio-design-system@12.3.7(@emotion/react@11.14.0(@types/react@18.3.33)(react@18.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.33)(react@18.3.1))(@types/react@18.3.33)(react@18.3.1))(date-fns@4.4.0)(lodash@4.18.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@zextras/carbonio-shell-ui@15.5.10(ff3d7d954b7c2b7d4d48ae8873167afb))':
+  '@zextras/carbonio-search-ui@https://codeload.github.com/zextras/carbonio-search-ui/tar.gz/67f33b6205d40eab27683fe5e417f8c7f861eefd(@types/react@18.3.33)(@zextras/carbonio-design-system@12.3.7(@emotion/react@11.14.0(@types/react@18.3.33)(react@18.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.33)(react@18.3.1))(@types/react@18.3.33)(react@18.3.1))(date-fns@4.4.0)(lodash@4.18.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@zextras/carbonio-shell-ui@15.5.10(ff3d7d954b7c2b7d4d48ae8873167afb))':
     dependencies:
       '@emotion/react': 11.14.0(@types/react@18.3.33)(react@18.3.1)
       '@emotion/styled': 11.14.1(@emotion/react@11.14.0(@types/react@18.3.33)(react@18.3.1))(@types/react@18.3.33)(react@18.3.1)
@@ -10851,7 +10851,7 @@ snapshots:
       - preact-render-to-string
       - use-sync-external-store
 
-  '@zextras/carbonio-ui-configs@3.0.31(@testing-library/dom@10.4.2)(typescript@5.9.3)':
+  '@zextras/carbonio-ui-configs@3.0.35(@testing-library/dom@10.4.2)(typescript@5.9.3)':
     dependencies:
       '@typescript-eslint/eslint-plugin': 8.70.0(@typescript-eslint/parser@8.70.0(eslint@8.57.1)(typescript@5.9.3))(eslint@8.57.1)(typescript@5.9.3)
       '@typescript-eslint/parser': 8.70.0(eslint@8.57.1)(typescript@5.9.3)
@@ -10890,7 +10890,7 @@ snapshots:
     transitivePeerDependencies:
       - '@types/react'
 
-  '@zextras/carbonio-ui-sdk@2.5.0(typescript@5.9.3)':
+  '@zextras/carbonio-ui-sdk@2.6.0(typescript@5.9.3)':
     dependencies:
       '@babel/core': 7.29.6
       '@svgr/webpack': 5.5.0
@@ -11701,14 +11701,14 @@ snapshots:
 
   css-loader@6.11.0(webpack@5.108.3(postcss@8.5.10)):
     dependencies:
-      icss-utils: 5.1.0(postcss@8.5.10)
-      postcss: 8.5.10
-      postcss-modules-extract-imports: 3.1.0(postcss@8.5.10)
-      postcss-modules-local-by-default: 4.2.0(postcss@8.5.10)
-      postcss-modules-scope: 3.2.1(postcss@8.5.10)
-      postcss-modules-values: 4.0.0(postcss@8.5.10)
+      icss-utils: 5.1.0(postcss@8.5.35)
+      postcss: 8.5.35
+      postcss-modules-extract-imports: 3.1.0(postcss@8.5.35)
+      postcss-modules-local-by-default: 4.2.0(postcss@8.5.35)
+      postcss-modules-scope: 3.2.1(postcss@8.5.35)
+      postcss-modules-values: 4.0.0(postcss@8.5.35)
       postcss-value-parser: 4.2.0
-      semver: 7.8.5
+      semver: 7.8.6
     optionalDependencies:
       webpack: 5.108.3(postcss@8.5.10)
 
@@ -12202,7 +12202,7 @@ snapshots:
     optionalDependencies:
       '@testing-library/dom': 10.4.2
 
-  eslint-plugin-jest-dom@5.12.4(@testing-library/dom@10.4.2)(eslint@8.57.1):
+  eslint-plugin-jest-dom@5.12.6(@testing-library/dom@10.4.2)(eslint@8.57.1):
     dependencies:
       eslint: 8.57.1
       requireindex: 1.2.0
@@ -13054,9 +13054,9 @@ snapshots:
     dependencies:
       safer-buffer: 2.1.2
 
-  icss-utils@5.1.0(postcss@8.5.10):
+  icss-utils@5.1.0(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.10
+      postcss: 8.5.35
 
   identity-obj-proxy@3.0.0:
     dependencies:
@@ -14242,32 +14242,32 @@ snapshots:
       cosmiconfig: 9.0.2(typescript@5.9.3)
       jiti: 2.7.0
       postcss: 8.5.10
-      semver: 7.8.5
+      semver: 7.8.6
     optionalDependencies:
       webpack: 5.108.3(postcss@8.5.10)
     transitivePeerDependencies:
       - typescript
 
-  postcss-modules-extract-imports@3.1.0(postcss@8.5.10):
+  postcss-modules-extract-imports@3.1.0(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.10
+      postcss: 8.5.35
 
-  postcss-modules-local-by-default@4.2.0(postcss@8.5.10):
+  postcss-modules-local-by-default@4.2.0(postcss@8.5.35):
     dependencies:
-      icss-utils: 5.1.0(postcss@8.5.10)
-      postcss: 8.5.10
+      icss-utils: 5.1.0(postcss@8.5.35)
+      postcss: 8.5.35
       postcss-selector-parser: 7.2.1
       postcss-value-parser: 4.2.0
 
-  postcss-modules-scope@3.2.1(postcss@8.5.10):
+  postcss-modules-scope@3.2.1(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.10
+      postcss: 8.5.35
       postcss-selector-parser: 7.2.1
 
-  postcss-modules-values@4.0.0(postcss@8.5.10):
+  postcss-modules-values@4.0.0(postcss@8.5.35):
     dependencies:
-      icss-utils: 5.1.0(postcss@8.5.10)
-      postcss: 8.5.10
+      icss-utils: 5.1.0(postcss@8.5.35)
+      postcss: 8.5.35
 
   postcss-selector-parser@7.2.1:
     dependencies:
